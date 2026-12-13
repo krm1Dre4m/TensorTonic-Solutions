@@ -1,9 +1,11 @@
 import numpy as np
 
 def rotate_around_z(points: list, theta: float) -> np.ndarray:
+    cosine = np.cos(theta)
+    sine = np.sin(theta)
     arr = np.array([
-        [np.cos(theta), -np.sin(theta), 0],
-        [np.sin(theta), np.cos(theta), 0],
+        [cosine, -sine, 0],
+        [sine, cosine, 0],
         [0, 0, 1]
     ])
     points = np.asarray(points)
